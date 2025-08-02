@@ -1,0 +1,139 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body {
+    
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+   background: #FFB75E;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #ED8F03, white);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #ED8F03, #e1deda); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+   background-size: cover;
+   background-position: cover;
+    
+
+
+}
+#logo{
+    color: orange;
+    
+}
+
+
+.continer { 
+    width: 400px;
+    height: 600px;
+    background: white;
+    border: solid;
+    border-radius: 15px;
+    padding: 30px 50px ;
+    margin-top: 30px;
+
+
+}
+
+h1{
+    text-align: center;
+    font-size: 36px;
+}
+ 
+ .continer .input1 {
+  
+    width: 300px;
+    height: 50px;
+    margin: 20px;
+ }
+
+ .input1 input{
+    
+    width: 250px; px;
+    height: 50px;
+background: transparent;
+border: none;
+outline: none;
+border: beige;
+border-radius: ;
+font-size: 16px;
+color: black;
+
+
+ }
+
+ .forget {
+    color: #fff;
+    text-decoration: underline;
+    text-align: right;
+    padding: 2px;
+    
+}
+ .forget a {
+    text-decoration: none;
+    color: #333;
+ }
+
+ .btn {
+    width: 250px;
+    height: 40px;
+    border-radius: 12px;
+margin-left: 12px;
+box-shadow: 0 0 15px;
+cursor: pointer;
+color: white;
+font-weight: 600;
+margin-top: 20px ;
+background-color: orange;
+
+
+ }
+  .btn:hover{
+    background-color: rgb(249, 196, 98);
+  }
+
+   .btn:active{
+    scale: 0.9;
+   }
+
+ .link { 
+    font-size: 17px;
+    text-align: center;
+    margin-top: 20px;
+
+
+ }
+ .links{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+ }
+
+ .links p img {
+    color: #c99191;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+    
+ }
+
+
+ 
+.or {
+    display: flex;
+    justify-content: center; 
+    margin-top: 60px;
+    word-spacing: 2px;
+}
+.or span a{
+    text-decoration: none;
+    
+    s
+    cursor: pointer;
+    text-align: center;
+   
+    
+}
